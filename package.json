@@ -1,8 +1,9 @@
 {
   "name": "forwarded",
   "version": "0.2.0",
-  "description": "Parse HTTP X-Forwarded-For header",
+  "description": "Parse HTTP Forwarded and X-Forwarded-For headers",
   "keywords": [
+    "forwarded",
     "x-forwarded-for",
     "http",
     "req"
@@ -47,7 +48,7 @@
   "size-limit": [
     {
       "path": "dist/index.js",
-      "limit": "500 B"
+      "limit": "630 B"
     }
   ],
   "ts-scripts": {
